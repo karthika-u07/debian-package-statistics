@@ -1,0 +1,17 @@
+# IDE settings
+.idea/
+.vscode/
+
+# Virtual environment
+.venv/
+
+# Debian Contents files (auto-generated when script runs)
+*.gz
+
+# Python cache
+__pycache__/
+*.py[cod]
+
+# OS files
+.DS_Store
+Thumbs.db
